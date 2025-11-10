@@ -22,4 +22,5 @@
 
 //定数
 #define VL53L0X_Adress 0x29
-#define i2c_port i2c0
+#define I2C_port i2c0
+#define SPI_port spi0
